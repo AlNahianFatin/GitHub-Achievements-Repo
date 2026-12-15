@@ -1,4 +1,4 @@
 # GitHub-Achievements-Repo
-This repo is created just to unlock various github achievements
-This is for pull shark
-Just one more time
+This repo is created just to unlock various github achievements.
+This is for pull shark.
+Just one more time.
